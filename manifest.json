@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "Getattoo",
+    "description": "Getattoo",
+    "version": "1.0",
+    "action": {
+      "default_popup": "default_page.html",
+      "default_icon": "logo.png"
+    }
+  }

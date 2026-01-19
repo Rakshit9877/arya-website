@@ -1,0 +1,59 @@
+.btn {
+	padding: 7px !important;
+	font-size: 14px !important;
+}
+
+.btn i {
+	font-size: 18px;
+}
+
+td form {
+	display: inline;
+}
+
+.log_bg {
+	background: url('../../app-assets/images/banner2.jpg') no-repeat center /cover;
+	position: relative;
+	z-index: 0;
+}
+
+.log_bg::before {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	background-color: rgb(255 255 255 / 0%);
+	backdrop-filter: blur(4px);
+	z-index: -1;
+}
+
+.bg_theme {
+	background: linear-gradient(
+		90deg,
+		#5f4b37 0%,
+		#745e47 50%,
+		#8a7156 100%
+	);
+}
+
+.toast-message {
+	color: #000;
+}
+
+
+
+
+
+/*================================================================================
+	Item Name: Vuexy - Vuejs, HTML & Laravel Admin Dashboard Template
+	Version: 2.0
+	Author: PIXINVENT
+	Author URL: http://www.themeforest.net/user/pixinvent
+================================================================================
+
+NOTE:
+------
+PLACE HERE YOUR OWN SCSS CODES AND IF NEEDED, OVERRIDE THE STYLES FROM THE OTHER STYLESHEETS.
+WE WILL RELEASE FUTURE UPDATES SO IN ORDER TO NOT OVERWRITE YOUR STYLES IT'S BETTER LIKE THIS.  */
